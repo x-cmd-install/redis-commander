@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,001 · **Forks**: 502 · **Open issues**: 349 · **Contributors**: 87
+- **Stars**: 4,000 · **Forks**: 503 · **Open issues**: 349 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 215 · **Open PRs**: 16 · **Closed issues**: 289 · **Open issues**: 60 · **Commits**: 1132
+- **Releases**: 0 · **Merged PRs**: 215 · **Open PRs**: 17 · **Closed issues**: 289 · **Open issues**: 60 · **Commits**: 1132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 4 | 0 | 2 | 0 |
-| last720d | 2024-12-10 | 0 | 2 | 10 | 6 | 11 | 20 |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last720d | 2024-12-11 | 0 | 2 | 11 | 6 | 10 | 20 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for redis-commander lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:13:56Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:11:56Z._
