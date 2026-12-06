@@ -14,15 +14,15 @@ x install redis-commander
 
 ## Code insight
 
-Total: **51,997** lines of code across **57** files in the top 5 languages.
+Total: **46,168** lines of code across **100** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 37,121 | 0 | 0 | 6 |
-| JavaScript | 6,983 | 1,054 | 1,165 | 22 |
-| Css | 6,648 | 47 | 1,046 | 5 |
-| Yaml | 732 | 143 | 30 | 21 |
-| Sh | 381 | 125 | 111 | 3 |
+| Json | 26,489 | 0 | 0 | 13 |
+| JavaScript | 8,010 | 902 | 1,343 | 43 |
+| Css | 6,671 | 47 | 1,044 | 5 |
+| TypeScript | 3,693 | 558 | 392 | 18 |
+| Yaml | 740 | 142 | 30 | 21 |
 
 ## OpenSSF Scorecard
 
@@ -40,24 +40,36 @@ Lowest-scoring checks:
 - **Homepage**: <http://joeferner.github.io/redis-commander/>
 - **License**: MIT
 
+## Release
+
+- **Latest**: `v0.10.0` (2026-12-06)
+- **Last commit**: 2026-12-06
+- **Assets in release**: 1
+
 ## Popularity
 
-- **Stars**: 4,001 · **Forks**: 502 · **Open issues**: 349 · **Contributors**: 87
+- **Stars**: 4,000 · **Forks**: 502 · **Open issues**: 349 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 215 · **Open PRs**: 17 · **Closed issues**: 289 · **Open issues**: 60 · **Commits**: 1132
+- **Releases**: 2 · **Merged PRs**: 260 · **Open PRs**: 11 · **Closed issues**: 291 · **Open issues**: 58 · **Commits**: 1236
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2025-12-10 | 0 | 0 | 5 | 0 | 2 | 0 |
-| last720d | 2024-12-15 | 0 | 2 | 11 | 6 | 9 | 20 |
+| 30d | 2026-11-06 | 2 | 42 | 11 | 0 | 0 | 53 |
+| last60d | 2026-10-07 | 2 | 42 | 11 | 0 | 1 | 53 |
+| 90d | 2026-09-07 | 2 | 42 | 11 | 0 | 1 | 53 |
+| last180d | 2026-06-09 | 2 | 43 | 11 | 0 | 1 | 55 |
+| 360d | 2025-12-11 | 2 | 44 | 11 | 0 | 2 | 56 |
+| last720d | 2024-12-16 | 2 | 47 | 11 | 6 | 9 | 124 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [redis-commander-0.10.0.tgz](https://github.com/joeferner/redis-commander/releases/download/v0.10.0/redis-commander-0.10.0.tgz) | 10.4 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -68,4 +80,4 @@ Install metadata for redis-commander lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:28:55Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:17:50Z._
