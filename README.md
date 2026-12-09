@@ -14,14 +14,14 @@ x install redis-commander
 
 ## Code insight
 
-Total: **37,246** lines of code across **171** files in the top 5 languages.
+Total: **38,261** lines of code across **257** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 10,204 | 0 | 0 | 13 |
-| JavaScript | 10,087 | 1,053 | 1,649 | 58 |
-| TypeScript | 8,977 | 1,707 | 950 | 74 |
-| Css | 6,671 | 47 | 1,044 | 5 |
+| TypeScript | 11,938 | 2,271 | 1,358 | 124 |
+| Json | 11,356 | 0 | 0 | 16 |
+| JavaScript | 7,155 | 555 | 1,005 | 52 |
+| Tsx | 6,244 | 273 | 382 | 44 |
 | Yaml | 742 | 146 | 30 | 21 |
 
 ## OpenSSF Scorecard
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.12.0` (2026-12-06)
-- **Last commit**: 2026-12-07
+- **Latest**: `v1.0.0-beta.1` (2026-12-06)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 315 · **Open PRs**: 4 · **Closed issues**: 291 · **Open issues**: 58 · **Commits**: 1316
+- **Releases**: 5 · **Merged PRs**: 320 · **Open PRs**: 0 · **Closed issues**: 323 · **Open issues**: 26 · **Commits**: 1368
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 97 | 4 | 0 | 0 | 97 |
-| last60d | 2026-10-09 | 4 | 97 | 4 | 0 | 1 | 97 |
-| 90d | 2026-09-09 | 4 | 97 | 4 | 0 | 1 | 97 |
-| last180d | 2026-06-11 | 4 | 98 | 4 | 0 | 1 | 99 |
-| 360d | 2025-12-13 | 4 | 99 | 4 | 0 | 2 | 100 |
-| last720d | 2024-12-18 | 4 | 102 | 4 | 6 | 9 | 204 |
+| 30d | 2026-11-09 | 5 | 102 | 0 | 0 | 0 | 125 |
+| last60d | 2026-10-10 | 5 | 102 | 0 | 1 | 0 | 125 |
+| 90d | 2026-09-10 | 5 | 102 | 0 | 1 | 0 | 125 |
+| last180d | 2026-06-12 | 5 | 103 | 0 | 1 | 0 | 127 |
+| 360d | 2025-12-14 | 5 | 104 | 0 | 1 | 1 | 128 |
+| last720d | 2024-12-19 | 5 | 107 | 0 | 12 | 3 | 256 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for redis-commander lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:40:49Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:03:44Z._
