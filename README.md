@@ -14,13 +14,13 @@ x install redis-commander
 
 ## Code insight
 
-Total: **38,261** lines of code across **257** files in the top 5 languages.
+Total: **38,136** lines of code across **258** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 11,938 | 2,271 | 1,358 | 124 |
-| Json | 11,356 | 0 | 0 | 16 |
-| JavaScript | 7,155 | 555 | 1,005 | 52 |
+| TypeScript | 11,947 | 2,276 | 1,359 | 124 |
+| Json | 11,204 | 0 | 0 | 16 |
+| JavaScript | 7,171 | 556 | 1,009 | 53 |
 | Tsx | 6,244 | 273 | 382 | 44 |
 | Yaml | 742 | 146 | 30 | 21 |
 
@@ -42,35 +42,35 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.0.0-beta.1` (2026-12-06)
-- **Last commit**: 2026-12-08
+- **Latest**: `v0.12.1` (2026-12-10)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 3,999 · **Forks**: 502 · **Open issues**: 349 · **Contributors**: 93
+- **Stars**: 4,000 · **Forks**: 502 · **Open issues**: 349 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 5 · **Merged PRs**: 320 · **Open PRs**: 0 · **Closed issues**: 323 · **Open issues**: 26 · **Commits**: 1368
+- **Releases**: 6 · **Merged PRs**: 324 · **Open PRs**: 2 · **Closed issues**: 325 · **Open issues**: 24 · **Commits**: 1376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 5 | 102 | 0 | 0 | 0 | 125 |
-| last60d | 2026-10-10 | 5 | 102 | 0 | 1 | 0 | 125 |
-| 90d | 2026-09-10 | 5 | 102 | 0 | 1 | 0 | 125 |
-| last180d | 2026-06-12 | 5 | 103 | 0 | 1 | 0 | 127 |
-| 360d | 2025-12-14 | 5 | 104 | 0 | 1 | 1 | 128 |
-| last720d | 2024-12-19 | 5 | 107 | 0 | 12 | 3 | 256 |
+| 30d | 2026-11-10 | 6 | 106 | 2 | 0 | 0 | 130 |
+| last60d | 2026-10-11 | 6 | 106 | 2 | 1 | 0 | 130 |
+| 90d | 2026-09-11 | 6 | 106 | 2 | 1 | 0 | 130 |
+| last180d | 2026-06-13 | 6 | 107 | 2 | 1 | 0 | 132 |
+| 360d | 2025-12-15 | 6 | 108 | 2 | 1 | 1 | 133 |
+| last720d | 2024-12-20 | 6 | 111 | 2 | 13 | 2 | 264 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [redis-commander-0.12.0.cdx.json](https://github.com/joeferner/redis-commander/releases/download/v0.12.0/redis-commander-0.12.0.cdx.json) | 268.3 KiB | `other` |
-| [redis-commander-0.12.0.tgz](https://github.com/joeferner/redis-commander/releases/download/v0.12.0/redis-commander-0.12.0.tgz) | 10.8 KiB | `native/unknown` |
+| [redis-commander-0.12.1.cdx.json](https://github.com/joeferner/redis-commander/releases/download/v0.12.1/redis-commander-0.12.1.cdx.json) | 268.3 KiB | `other` |
+| [redis-commander-0.12.1.tgz](https://github.com/joeferner/redis-commander/releases/download/v0.12.1/redis-commander-0.12.1.tgz) | 10.8 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for redis-commander lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:03:44Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:18:25Z._
