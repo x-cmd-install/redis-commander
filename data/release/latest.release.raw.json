@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/joeferner/redis-commander/releases/476783855",
-  "assets_url": "https://api.github.com/repos/joeferner/redis-commander/releases/476783855/assets",
-  "upload_url": "https://uploads.github.com/repos/joeferner/redis-commander/releases/476783855/assets{?name,label}",
-  "html_url": "https://github.com/joeferner/redis-commander/releases/tag/v0.12.1",
-  "id": 476783855,
+  "url": "https://api.github.com/repos/joeferner/redis-commander/releases/476957850",
+  "assets_url": "https://api.github.com/repos/joeferner/redis-commander/releases/476957850/assets",
+  "upload_url": "https://uploads.github.com/repos/joeferner/redis-commander/releases/476957850/assets{?name,label}",
+  "html_url": "https://github.com/joeferner/redis-commander/releases/tag/v1.0.0",
+  "id": 476957850,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAEe-os4cayTv",
-  "tag_name": "v0.12.1",
+  "node_id": "RE_kwDOAEe-os4cbcya",
+  "tag_name": "v1.0.0",
   "target_commitish": "master",
-  "name": "v0.12.1",
+  "name": "v1.0.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-10T14:14:41Z",
-  "updated_at": "2026-12-10T14:20:12Z",
-  "published_at": "2026-12-10T14:19:52Z",
+  "created_at": "2026-12-10T16:08:36Z",
+  "updated_at": "2026-12-10T16:17:46Z",
+  "published_at": "2026-12-10T16:17:32Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/860718511",
-      "id": 860718511,
-      "node_id": "RA_kwDOAEe-os4zTYWv",
-      "name": "redis-commander-0.12.1.cdx.json",
+      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/861198439",
+      "id": 861198439,
+      "node_id": "RA_kwDOAEe-os4zVNhn",
+      "name": "redis-commander-1.0.0.cdx.json",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/json",
       "state": "uploaded",
-      "size": 274751,
-      "digest": "sha256:58971b3b9c4d62669cf0fdede954b56516d09b0d1aa884c4b7feda18c2882e3d",
-      "download_count": 1,
-      "created_at": "2026-12-10T14:19:51Z",
-      "updated_at": "2026-12-10T14:19:52Z",
-      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v0.12.1/redis-commander-0.12.1.cdx.json"
+      "size": 876951,
+      "digest": "sha256:59116ca0b24635cd789211fd8fa3ecb0a9242d8f52ce974c073ec4279befc77b",
+      "download_count": 2,
+      "created_at": "2026-12-10T16:17:31Z",
+      "updated_at": "2026-12-10T16:17:31Z",
+      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v1.0.0/redis-commander-1.0.0.cdx.json"
     },
     {
-      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/860720320",
-      "id": 860720320,
-      "node_id": "RA_kwDOAEe-os4zTYzA",
-      "name": "redis-commander-0.12.1.tgz",
+      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/861199369",
+      "id": 861199369,
+      "node_id": "RA_kwDOAEe-os4zVNwJ",
+      "name": "redis-commander-1.0.0.tgz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -101,15 +101,15 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 11077,
-      "digest": "sha256:5a7ca80346a1bc2a2548010ad3954f91b6079d4ed61ef67672cf31e5d79a263e",
-      "download_count": 2,
-      "created_at": "2026-12-10T14:20:11Z",
-      "updated_at": "2026-12-10T14:20:11Z",
-      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v0.12.1/redis-commander-0.12.1.tgz"
+      "size": 11065,
+      "digest": "sha256:201517f3b84287e7fed00cba760443616803ed836f9245c29852837612f8a3ca",
+      "download_count": 3,
+      "created_at": "2026-12-10T16:17:45Z",
+      "updated_at": "2026-12-10T16:17:45Z",
+      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v1.0.0/redis-commander-1.0.0.tgz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/joeferner/redis-commander/tarball/v0.12.1",
-  "zipball_url": "https://api.github.com/repos/joeferner/redis-commander/zipball/v0.12.1",
-  "body": "#### Bugfixes\n* key names and connection labels in the key tree are shown as text: a key name with HTML in it ran script in the browser of anyone browsing the Redis (stored XSS, GHSA-g77m-rfjj-qpfm); error messages shown in the page are escaped too\n"
+  "tarball_url": "https://api.github.com/repos/joeferner/redis-commander/tarball/v1.0.0",
+  "zipball_url": "https://api.github.com/repos/joeferner/redis-commander/zipball/v1.0.0",
+  "body": "The new web UI (React) and the REST API v3, released as 1.0.0-beta.1: upgrading from 0.12, read the upgrade notes of [1.0.0-beta.1](https://github.com/joeferner/redis-commander/blob/master/CHANGELOG.md#version-100-beta1) too. The old web UI is removed; the legacy routes `/apiv1` and `/apiv2` are deprecated and will be removed in a later major version.\n\n#### Upgrade notes\n* connections given by env vars (`REDIS_HOSTS`, `REDIS_HOST`, `REDIS_PASSWORD`, ...) or command line parameters (`--redis-host`, `--redis-password`, ...) are kept in memory only and no longer saved to `local-<NODE_ENV>.json` (#602): they are created again on every start. A connection given only once on the command line is no longer remembered for later starts without it; add it in the UI or a config file instead. Copies saved by older versions are removed from the file at the next start\n\n#### Enhancements\n* jsonwebtoken 9.0.2 → 9.0.3 (jws 3 → 4), used to check the tokens of the SSO sign-in\n\n#### Bugfixes\n* passwords of connections given by env vars or command line parameters were written to disk: the Docker entrypoint wrote the connections of `REDIS_HOSTS` into `local-production.json`, and Redis Commander saved the connection of the command line and, on every change in the UI, all connections into it (#602); `REDIS_HOSTS` is read by Redis Commander itself now\n* adding a connection in the UI failed with 500 (`The \"path\" argument must be of type string`) without the env var `NODE_CONFIG_DIR`, e.g. in the Docker image with a writable config directory or with the npm package: the connections are saved to `./config` then, as node-config reads them from there\n* Docker image and Helm chart: the config files `*-docker.json` are loaded, e.g. the connections of the Helm chart's `connections.local_production_json` (`local-production-docker.json`), which were ignored; the image sets `NODE_APP_INSTANCE=docker` for the app and the healthcheck (#565)\n* Helm chart: the liveness probe requested `/favicon.png`, which the new UI no longer has, so Kubernetes kept restarting the pod; it requests `/healthcheck` now\n* a connection to another database than 0 of a server that reports cluster mode (e.g. Dragonfly with `--cluster_mode=emulated`) is no longer switched to a cluster connection, which only has database 0: all such connections showed database 0 (#606)\n"
 }
