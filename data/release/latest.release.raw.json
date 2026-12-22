@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/joeferner/redis-commander/releases/488532567",
-  "assets_url": "https://api.github.com/repos/joeferner/redis-commander/releases/488532567/assets",
-  "upload_url": "https://uploads.github.com/repos/joeferner/redis-commander/releases/488532567/assets{?name,label}",
-  "html_url": "https://github.com/joeferner/redis-commander/releases/tag/v1.0.1",
-  "id": 488532567,
+  "url": "https://api.github.com/repos/joeferner/redis-commander/releases/491968211",
+  "assets_url": "https://api.github.com/repos/joeferner/redis-commander/releases/491968211/assets",
+  "upload_url": "https://uploads.github.com/repos/joeferner/redis-commander/releases/491968211/assets{?name,label}",
+  "html_url": "https://github.com/joeferner/redis-commander/releases/tag/v1.0.2",
+  "id": 491968211,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAEe-os4dHmpX",
-  "tag_name": "v1.0.1",
+  "node_id": "RE_kwDOAEe-os4dUtbT",
+  "tag_name": "v1.0.2",
   "target_commitish": "master",
-  "name": "v1.0.1",
+  "name": "v1.0.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-18T22:00:00Z",
-  "updated_at": "2026-12-18T22:09:22Z",
-  "published_at": "2026-12-18T22:09:04Z",
+  "created_at": "2026-12-21T22:38:11Z",
+  "updated_at": "2026-12-21T22:47:20Z",
+  "published_at": "2026-12-21T22:47:03Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/903244186",
-      "id": 903244186,
-      "node_id": "RA_kwDOAEe-os411mma",
-      "name": "redis-commander-1.0.1.cdx.json",
+      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/918286150",
+      "id": 918286150,
+      "node_id": "RA_kwDOAEe-os42u-9G",
+      "name": "redis-commander-1.0.2.cdx.json",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -66,17 +66,17 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 854668,
-      "digest": "sha256:087c6aa3cb90631a9324cdcd4ba208a568a5f5d9a9b24f0179d379e75a805212",
+      "digest": "sha256:e79ba81406c71571066190bb389041e3c59dd385eeef8101e011b09bc3ae4ba2",
       "download_count": 3,
-      "created_at": "2026-12-18T22:09:03Z",
-      "updated_at": "2026-12-18T22:09:03Z",
-      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v1.0.1/redis-commander-1.0.1.cdx.json"
+      "created_at": "2026-12-21T22:47:03Z",
+      "updated_at": "2026-12-21T22:47:03Z",
+      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v1.0.2/redis-commander-1.0.2.cdx.json"
     },
     {
-      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/903245143",
-      "id": 903245143,
-      "node_id": "RA_kwDOAEe-os411m1X",
-      "name": "redis-commander-1.0.1.tgz",
+      "url": "https://api.github.com/repos/joeferner/redis-commander/releases/assets/918287125",
+      "id": 918287125,
+      "node_id": "RA_kwDOAEe-os42u_MV",
+      "name": "redis-commander-1.0.2.tgz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -102,14 +102,14 @@
       "content_type": "application/x-gtar",
       "state": "uploaded",
       "size": 11069,
-      "digest": "sha256:2425caaf17a5b5ce2ff4981a40fdd1517a0ea8d6da91ae11982dbdc5f85918d4",
+      "digest": "sha256:cb94fc601bce23fc76410fb1e1b413334eacf77b0ab6178a83a7e3bbf16b9f33",
       "download_count": 4,
-      "created_at": "2026-12-18T22:09:22Z",
-      "updated_at": "2026-12-18T22:09:22Z",
-      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v1.0.1/redis-commander-1.0.1.tgz"
+      "created_at": "2026-12-21T22:47:19Z",
+      "updated_at": "2026-12-21T22:47:20Z",
+      "browser_download_url": "https://github.com/joeferner/redis-commander/releases/download/v1.0.2/redis-commander-1.0.2.tgz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/joeferner/redis-commander/tarball/v1.0.1",
-  "zipball_url": "https://api.github.com/repos/joeferner/redis-commander/zipball/v1.0.1",
-  "body": "#### Bugfixes\n* read-only mode with servers that do not list their commands (`COMMAND` fails, e.g. denied by an ACL or renamed): the built-in list of read-only commands now checks subcommands and no longer allows commands that change data, the connection or the server, or that read the server's configuration (`CONFIG GET`, `DEBUG OBJECT`); a warning is logged when read-only mode uses this list\n"
+  "tarball_url": "https://api.github.com/repos/joeferner/redis-commander/tarball/v1.0.2",
+  "zipball_url": "https://api.github.com/repos/joeferner/redis-commander/zipball/v1.0.2",
+  "body": "#### Security\n* SSO sign-in without username and password (`SSO_ENABLED` without `HTTP_USER` and `HTTP_PASSWORD`/`HTTP_PASSWORD_HASH`) left the http auth disabled: all routes were open without sign-in and every SSO token was accepted (GHSA-ffqj-cp2f-gx9w, affects 0.7.0 to 1.0.1). SSO alone now requires the sign-in; the sign-in with username and password is refused if none is configured, and the web client asks to sign in through the identity provider instead\n"
 }
