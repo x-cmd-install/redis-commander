@@ -14,14 +14,14 @@ x install redis-commander
 
 ## 代码洞察
 
-合计: **37,987** 行代码（覆盖前 5 种语言、共 **258** 个文件）。
+合计: **38,128** 行代码（覆盖前 5 种语言、共 **258** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 11,997 | 2,298 | 1,365 | 124 |
+| TypeScript | 12,018 | 2,309 | 1,368 | 124 |
 | Json | 10,977 | 0 | 0 | 16 |
-| JavaScript | 7,272 | 560 | 1,021 | 53 |
-| Tsx | 6,244 | 273 | 382 | 44 |
+| JavaScript | 7,336 | 562 | 1,030 | 53 |
+| Tsx | 6,300 | 277 | 386 | 44 |
 | Yaml | 742 | 146 | 30 | 21 |
 
 ## OpenSSF Scorecard 评分
@@ -42,8 +42,8 @@ x install redis-commander
 
 ## 发布
 
-- **最新版本**: `v1.0.1` (2026-12-18)
-- **最近提交**: 2026-12-18
+- **最新版本**: `v1.0.2` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 2 个
 
 ## 流行度
@@ -52,25 +52,25 @@ x install redis-commander
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 332 · **开放 PR**: 0 · **已关闭 issue**: 326 · **开放 issue**: 23 · **提交数**: 1393
+- **发布数**: 9 · **已合并 PR**: 332 · **开放 PR**: 0 · **已关闭 issue**: 326 · **开放 issue**: 23 · **提交数**: 1396
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 8 | 114 | 0 | 0 | 0 | 139 |
-| last60d | 2026-10-22 | 8 | 114 | 0 | 1 | 0 | 139 |
-| 90d | 2026-09-22 | 8 | 114 | 0 | 1 | 0 | 139 |
-| last180d | 2026-06-24 | 8 | 115 | 0 | 1 | 0 | 141 |
-| 360d | 2025-12-26 | 8 | 116 | 0 | 1 | 1 | 142 |
-| last720d | 2024-12-31 | 8 | 119 | 0 | 14 | 1 | 281 |
+| 30d | 2026-11-22 | 9 | 114 | 0 | 0 | 0 | 141 |
+| last60d | 2026-10-23 | 9 | 114 | 0 | 1 | 0 | 141 |
+| 90d | 2026-09-23 | 9 | 114 | 0 | 1 | 0 | 141 |
+| last180d | 2026-06-25 | 9 | 115 | 0 | 1 | 0 | 143 |
+| 360d | 2025-12-27 | 9 | 116 | 0 | 1 | 1 | 144 |
+| last720d | 2025-01-01 | 9 | 119 | 0 | 14 | 1 | 284 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [redis-commander-1.0.1.cdx.json](https://github.com/joeferner/redis-commander/releases/download/v1.0.1/redis-commander-1.0.1.cdx.json) | 834.6 KiB | `other` |
-| [redis-commander-1.0.1.tgz](https://github.com/joeferner/redis-commander/releases/download/v1.0.1/redis-commander-1.0.1.tgz) | 10.8 KiB | `native/unknown` |
+| [redis-commander-1.0.2.cdx.json](https://github.com/joeferner/redis-commander/releases/download/v1.0.2/redis-commander-1.0.2.cdx.json) | 834.6 KiB | `other` |
+| [redis-commander-1.0.2.tgz](https://github.com/joeferner/redis-commander/releases/download/v1.0.2/redis-commander-1.0.2.tgz) | 10.8 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ redis-commander 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:32:50Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:50:39Z._
