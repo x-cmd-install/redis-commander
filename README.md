@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,999 · **Forks**: 501 · **Open issues**: 349 · **Contributors**: 93
+- **Stars**: 3,999 · **Forks**: 500 · **Open issues**: 349 · **Contributors**: 93
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 9 | 114 | 3 | 0 | 0 | 141 |
-| last60d | 2026-10-25 | 9 | 114 | 3 | 1 | 0 | 141 |
-| 90d | 2026-09-25 | 9 | 114 | 3 | 1 | 0 | 141 |
-| last180d | 2026-06-27 | 9 | 115 | 3 | 1 | 0 | 143 |
-| 360d | 2025-12-29 | 9 | 116 | 3 | 1 | 1 | 144 |
-| last720d | 2025-01-03 | 9 | 119 | 3 | 14 | 1 | 284 |
+| 30d | 2026-11-26 | 9 | 114 | 3 | 0 | 0 | 141 |
+| last60d | 2026-10-27 | 9 | 114 | 3 | 0 | 0 | 141 |
+| 90d | 2026-09-27 | 9 | 114 | 3 | 1 | 0 | 141 |
+| last180d | 2026-06-29 | 9 | 115 | 3 | 1 | 0 | 143 |
+| 360d | 2025-12-31 | 9 | 116 | 3 | 1 | 1 | 144 |
+| last720d | 2025-01-05 | 9 | 119 | 3 | 14 | 1 | 284 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for redis-commander lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:11Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:45:15Z._
