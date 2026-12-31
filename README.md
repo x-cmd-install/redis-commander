@@ -26,13 +26,13 @@ Total: **38,128** lines of code across **258** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3 / 10**
+Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/26 approved changesets -- score normalized to 0
-- **Security-Policy** (4/10) — security policy file detected
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 9 | 114 | 3 | 0 | 0 | 140 |
-| last60d | 2026-10-31 | 9 | 114 | 3 | 0 | 0 | 141 |
-| 90d | 2026-10-01 | 9 | 114 | 3 | 1 | 0 | 141 |
-| last180d | 2026-07-03 | 9 | 115 | 3 | 1 | 0 | 143 |
-| 360d | 2026-01-04 | 9 | 116 | 3 | 1 | 1 | 144 |
-| last720d | 2025-01-09 | 9 | 119 | 3 | 14 | 1 | 284 |
+| 30d | 2026-12-01 | 9 | 113 | 3 | 0 | 0 | 140 |
+| last60d | 2026-11-01 | 9 | 114 | 3 | 0 | 0 | 141 |
+| 90d | 2026-10-02 | 9 | 114 | 3 | 1 | 0 | 141 |
+| last180d | 2026-07-04 | 9 | 115 | 3 | 1 | 0 | 143 |
+| 360d | 2026-01-05 | 9 | 116 | 3 | 1 | 1 | 144 |
+| last720d | 2025-01-10 | 9 | 119 | 3 | 14 | 1 | 284 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for redis-commander lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:41Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:19:42Z._
